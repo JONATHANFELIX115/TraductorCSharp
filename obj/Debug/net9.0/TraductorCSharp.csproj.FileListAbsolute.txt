@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\TraductorCSharp\bin\Debug\net9.0\TraductorCSharp.exe
+C:\Users\User\Desktop\TraductorCSharp\bin\Debug\net9.0\TraductorCSharp.deps.json
+C:\Users\User\Desktop\TraductorCSharp\bin\Debug\net9.0\TraductorCSharp.runtimeconfig.json
+C:\Users\User\Desktop\TraductorCSharp\bin\Debug\net9.0\TraductorCSharp.dll
+C:\Users\User\Desktop\TraductorCSharp\bin\Debug\net9.0\TraductorCSharp.pdb
+C:\Users\User\Desktop\TraductorCSharp\obj\Debug\net9.0\TraductorCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\TraductorCSharp\obj\Debug\net9.0\TraductorCSharp.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\TraductorCSharp\obj\Debug\net9.0\TraductorCSharp.AssemblyInfo.cs
+C:\Users\User\Desktop\TraductorCSharp\obj\Debug\net9.0\TraductorCSharp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\TraductorCSharp\obj\Debug\net9.0\TraductorCSharp.dll
+C:\Users\User\Desktop\TraductorCSharp\obj\Debug\net9.0\refint\TraductorCSharp.dll
+C:\Users\User\Desktop\TraductorCSharp\obj\Debug\net9.0\TraductorCSharp.pdb
+C:\Users\User\Desktop\TraductorCSharp\obj\Debug\net9.0\TraductorCSharp.genruntimeconfig.cache
+C:\Users\User\Desktop\TraductorCSharp\obj\Debug\net9.0\ref\TraductorCSharp.dll
